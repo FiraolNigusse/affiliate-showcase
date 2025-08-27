@@ -1,0 +1,21 @@
+[
+    {
+      "name": "Teachable – Create & Sell Online Courses",
+      "image": "https://via.placeholder.com/250x150.png?text=Teachable",
+      "price": "From $39/month",
+      "link": "https://teachable.sjv.io/yourAffiliateID"
+    },
+    {
+      "name": "Udemy – Learn Anything Online",
+      "image": "https://via.placeholder.com/250x150.png?text=Udemy",
+      "price": "Courses from $9.99",
+      "link": "https://www.udemy.com/course/your-course-id/?ref=yourAffiliateID"
+    },
+    {
+      "name": "Grammarly Premium – Writing Assistant",
+      "image": "https://via.placeholder.com/250x150.png?text=Grammarly",
+      "price": "Free & Premium Plans",
+      "link": "https://grammarly.com/affiliateID"
+    }
+  ]
+  

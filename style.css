@@ -1,0 +1,199 @@
+/* Body & Global */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f4f8; /* soft pastel background */
+    color: #333;
+    text-align: center;
+    opacity: 0;
+    animation: pageFade 1s ease forwards;
+  }
+  
+  /* Page fade-in */
+  @keyframes pageFade {
+    to { opacity: 1; }
+  }
+  
+  /* Header */
+  header {
+    background: linear-gradient(135deg, #6a11cb, #2575fc); /* vibrant gradient */
+    color: white;
+    padding: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    animation: slideDown 1s ease forwards;
+  }
+  
+  header p {
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    color: #e0e7ff; /* soft complementary text */
+  }
+  
+  /* Header animation */
+  @keyframes slideDown {
+    0% { opacity: 0; transform: translateY(-20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Product Grid */
+  .product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 2rem;
+  }
+  
+  /* Product Card */
+  .product-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin: 1rem;
+    padding: 1rem;
+    width: 260px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+  }
+  
+  /* Card hover */
+  .product-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+  }
+  
+  /* Fade-in animation */
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translate3d(0, 20px, 0); }
+    100% { opacity: 1; transform: translate3d(0, 0, 0); }
+  }
+  
+  /* Product images */
+  .product-card img {
+    width: 100%;
+    border-radius: 12px;
+    border-bottom: 4px solid #6a11cb; /* accent color */
+    transition: transform 0.3s ease;
+  }
+  
+  .product-card img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Product title */
+  .product-card h2 {
+    font-size: 1.3rem;
+    margin: 0.5rem 0;
+    color: #333;
+  }
+  
+  /* Product price */
+  .product-card p {
+    font-weight: bold;
+    color: #2575fc; /* main accent color */
+    margin: 0.5rem 0;
+  }
+  
+  /* Product button */
+  .product-card a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    text-decoration: none;
+    background: #6a11cb; /* gradient purple */
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  }
+  
+  .product-card a:hover {
+    background: #2575fc; /* change to blue on hover */
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(38, 97, 255, 0.5);
+  }
+  
+  /* Footer */
+footer {
+    background: #f0f4f8; 
+    color: #555;           
+    padding: 1.5rem;
+    margin-top: 2rem;
+    font-size: 0.95rem;
+    border-top: 1px solid #ddd; /* subtle separation from content */
+  }
+  
+  footer a {
+    color: #2575fc;  /* link accent color */
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  footer a:hover {
+    color: #6a11cb;  /* purple accent on hover */
+  }
+  /* Make bullets close to text */
+ul {
+    padding-left: 20px;  
+    margin: 1rem 0;      
+    list-style-position: inside; 
+  }
+  
+  li {
+    margin-bottom: 0.5rem; 
+  }
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .feature-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .feature-card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(120deg, #6c63ff, #00c6ff);
+    transform: rotate(45deg);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 0;
+  }
+  
+  .feature-card:hover::before {
+    opacity: 0.1;
+  }
+  
+  .feature-card h3,
+  .feature-card p {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  }
+  
